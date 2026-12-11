@@ -9,8 +9,8 @@ Open `index.html` in any modern browser (double-click it). An internet connectio
 ```
 RT-Real-Estate-Website/
 ├── index.html        all page content and SEO (meta, Open Graph, LocalBusiness JSON-LD)
-├── css/style.css     all styling (tokens, layout, responsive rules)
-├── js/script.js      sticky header, mobile menu, scroll reveal, active nav, contact form
+├── /style.css     all styling (tokens, layout, responsive rules)
+├── /script.js      sticky header, mobile menu, scroll reveal, active nav, contact form
 ├── images/           hero, about, 16 service and 6 project illustrations (SVG), favicon, og-image.png
 └── README.md
 ```
